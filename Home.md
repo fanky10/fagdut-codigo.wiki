@@ -1,4 +1,4 @@
-Bienvenidos a la wiki. Aquí encontraran la guia para las distintas ejercitaciones.
+# Curso Android - Fagdut.
 
 # Ejercicio Base
 
@@ -18,3 +18,23 @@ Color primario: #795548
 Color primario oscuro: #5D4037
 
 Se debe prestar especial atención al buen uso de las herramientas del marco de trabajo, como son los recursos.
+
+
+
+## v1.2.0 - Detalle del personaje
+
+### Modificación Actividad: ActivityMain
+- Agregar botón con texto: "Ir"
+- Cambiar el mensaje de bienvenida por: "Detalle de personaje".
+
+### Agrega Actividad: DetalleActivity
+- Se debe crear una nueva Actividad: DetalleActivity con el layout asociado correspondiente: activity_detalle.xml
+- La misma muestra simplemente el nombre de uno de los personajes.
+
+### Flujo de Actividades
+- ActivityMain debe lanzar DetalleActivity
+
+_Trip trick: utilizar un intent para lanzar una nueva actividad_
+
+[Pull Request con los cambios:](https://github.com/fanky10/fagdut-codigo/pull/1/files)
+
