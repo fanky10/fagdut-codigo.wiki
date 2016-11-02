@@ -1,4 +1,4 @@
-Descontinuado, ver la wiki en: fagdut-android/fagdut-codigo/wiki
+Descontinuado, ver la wiki en: [fagdut-android/fagdut-codigo](https://github.com/fagdut-android/fagdut-codigo/wiki/Ejercicio-Base)
 
 # Curso Android - Fagdut.
 
