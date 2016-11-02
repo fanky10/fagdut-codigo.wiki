@@ -1,3 +1,5 @@
+Descontinuado, ver la wiki en: fagdut-android/fagdut-codigo/wiki
+
 # Curso Android - Fagdut.
 
 # Ejercicio Base
